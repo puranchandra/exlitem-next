@@ -273,7 +273,7 @@ export function ExpertCard({
               <div className='mb-2 flex items-start justify-between'>
                 <div>
                   <Link
-                    href={`/expert/${expert.uuid}/expert/`}
+                    href={`/expert/${expert.uuid}/`}
                     className='hover:text-primary text-lg font-semibold transition-colors'
                   >
                     {expert.name}
@@ -360,7 +360,7 @@ export function ExpertCard({
               )}
 
               <div className='flex flex-col gap-3'>
-                <Link href={`/expert/${expert.uuid}/expert/`}>
+                <Link href={`/expert/${expert.uuid}/`}>
                   <Button variant='outline' className='w-full'>
                     <Eye className='mr-2 h-4 w-4' />
                     View Profile
@@ -403,7 +403,7 @@ export function ExpertCard({
         {/* Name and title below, center-aligned */}
         <div className='text-center'>
           <Link
-            href={`/expert/${expert.uuid}/expert/`}
+            href={`/expert/${expert.uuid}/`}
             className='hover:text-primary line-clamp-1 font-semibold transition-colors'
           >
             {expert.name}
@@ -488,7 +488,7 @@ export function ExpertCard({
 
         {/* Actions */}
         <div className='space-y-3'>
-          <Link href={`/expert/${expert.uuid}/expert/`}>
+          <Link href={`/expert/${expert.uuid}/`}>
             <Button variant='outline' className='w-full'>
               <Eye className='mr-2 h-4 w-4' />
               View Profile

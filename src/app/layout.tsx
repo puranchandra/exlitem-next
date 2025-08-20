@@ -7,6 +7,7 @@ import { ClientThemeProvider } from '@/components/common/ClientThemeProvider';
 import { fontVariables } from '@/lib/font';
 import { cn } from '@/lib/utils';
 import { cookies } from 'next/headers';
+import { Toaster } from "@/components/ui/sonner";
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -36,6 +37,7 @@ export default async function RootLayout({
           baseTheme: dark,
         }}>
           <ClientThemeProvider>
+            <Toaster position='top-right' richColors />
             <HeaderSection />
             {children}
           </ClientThemeProvider>
